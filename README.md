@@ -1,12 +1,14 @@
 # Assignment Question -
 
-Task 1. Map Panel: Prepare a single panel of two maps for any region within the Himalayas.
+# Task 1:
+Map Panel: Prepare a single panel of two maps for any region within the Himalayas.
 (a) Elevation Map: An elevation map showing topographic variation. All major rivers should be
 plotted on the map with their names clearly labelled. Elevation variation must be indexed with a
 colorbar. (b) Slope Map: A slope map of the exact same region, complete with a proper index.
 Provide a detailed caption for the panel explaining the data source, the region, and the key features
 shown.
-Task 2. Graph Panel: Prepare a single panel of four graphs. You can use any dataset of your
+# Task 2:
+Graph Panel: Prepare a single panel of four graphs. You can use any dataset of your
 choice (e.g., topographic swath profiles, river longitudinal profiles, precipitation data, grain-size
 distributions, simple-scatter plot data, etc.). Create four well-designed graphs. Provide a detailed
 caption for the panel explaining the data and the purpose of each graph.
